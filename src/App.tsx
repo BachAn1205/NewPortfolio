@@ -6,6 +6,8 @@ import { Footer } from "./components/layout/Footer";
 import { HomePage } from "./pages/HomePage";
 import { WorkPage } from "./pages/WorkPage";
 import { LabPage } from "./pages/LabPage";
+import { CinemaPage } from "./pages/CinemaPage";
+import { HonorsPage } from "./pages/HonorsPage";
 import { AboutPage } from "./pages/AboutPage";
 import { ContactPage } from "./pages/ContactPage";
 import { ProjectDetailPage } from "./pages/ProjectDetailPage";
@@ -35,6 +37,10 @@ export function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/work" element={<WorkPage />} />
             <Route path="/work/:slug" element={<ProjectDetailPage />} />
+            <Route path="/projects" element={<WorkPage />} />
+            <Route path="/projects/:slug" element={<ProjectDetailPage />} />
+            <Route path="/cinema" element={<CinemaPage />} />
+            <Route path="/honors" element={<HonorsPage />} />
             <Route path="/lab" element={<LabPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/contact" element={<ContactPage />} />

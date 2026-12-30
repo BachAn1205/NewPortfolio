@@ -8,7 +8,7 @@ import LiveClock from "../components/vf/LiveClock";
 import Availability from "../components/vf/Availability";
 import { VfButton } from "../components/ui/VfButton";
 import { ProjectRow } from "../components/ui/ProjectRow";
-import { projects, experiments, recognition } from "../data/cms";
+import { projects, experiments, recognition, academicSnapshot } from "../data/cms";
 
 const VOID_SLIDES = [
   {
@@ -74,11 +74,25 @@ export function HomePage() {
         </div>
 
         {/* Intro */}
-        <div className="w-full flex flex-col sm:flex-row sm:items-center justify-between gap-[20px] md:gap-[40px]">
-          <p className="max-w-[360px] text-[15px] leading-[1.45] text-[#E9E7E2]">
-            I build quiet interfaces that move like light.
-          </p>
-          <VfButton label="View selected work" arrow="↓" to="/#work" variant="primary" />
+        <div className="w-full flex flex-col lg:flex-row lg:items-center justify-between gap-[20px] md:gap-[32px]">
+          <div className="flex flex-col gap-[6px]">
+            <p className="font-mono-vf text-[12px] text-[#6B7CFF]">
+              First-Year Computer Science Applicant · Web Development · Film &amp; Social Analysis
+            </p>
+            <p className="max-w-[440px] text-[15px] leading-[1.45] text-[#E9E7E2]">
+              I build quiet interfaces that move like light.
+            </p>
+          </div>
+          <div className="flex flex-wrap items-center gap-[12px]">
+            <VfButton label="View Projects" arrow="↓" to="/#work" variant="primary" />
+            <VfButton label="Read Film Essays" arrow="→" to="/cinema" variant="ghost" />
+            <VfButton label="Download CV (PDF)" arrow="→" to="/about#resume" variant="ghost" />
+            <div className="flex items-center gap-[14px] pl-2 font-mono-vf text-[11px] text-[#7C7C84]">
+              <a href="https://github.com/" target="_blank" rel="noreferrer" className="hover:text-[#6B7CFF] transition-colors">GitHub</a>
+              <a href="mailto:hello@rheasolis.com" className="hover:text-[#6B7CFF] transition-colors">Email</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="hover:text-[#6B7CFF] transition-colors">LinkedIn</a>
+            </div>
+          </div>
         </div>
 
         {/* Wordmark */}
@@ -145,8 +159,8 @@ export function HomePage() {
                   Record
                 </span>
               </div>
-              <p className="font-mono-vf text-[13px] text-[#E9E7E2]">48 launches</p>
-              <p className="font-mono-vf text-[13px] text-[#E9E7E2]">12 years</p>
+              <p className="font-mono-vf text-[13px] text-[#E9E7E2]">{academicSnapshot}</p>
+              <p className="font-mono-vf text-[13px] text-[#E9E7E2]">48 launches · 12 years</p>
               <p className="font-mono-vf text-[13px] text-[#7C7C84]">9 countries</p>
             </div>
 
@@ -380,10 +394,16 @@ export function HomePage() {
             <div className="flex flex-col gap-[14px]">
               <span className="font-mono-vf text-[12px] text-[#7C7C84]">(09)</span>
               <h2 className="font-wide-vf text-[32px] md:text-[48px] font-medium tracking-[-0.03em] text-[#E9E7E2]">
-                Record
+                Honors &amp; Record
               </h2>
+              <span className="font-mono-vf text-[12px] text-[#6B7CFF]">{academicSnapshot}</span>
             </div>
-            <span className="font-mono-vf text-[12px] text-[#7C7C84]">2024 — 2026</span>
+            <Link
+              to="/honors"
+              className="font-mono-vf text-[12px] text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
+            >
+              All honors →
+            </Link>
           </div>
 
           <div className="vf-log flex flex-col w-full border-t border-[#1D1D22]">

@@ -31,14 +31,6 @@ export function Footer() {
             hello@rheasolis.com
           </a>
           <a
-            href="https://www.instagram.com/"
-            target="_blank"
-            rel="noreferrer"
-            className="text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
-          >
-            Instagram
-          </a>
-          <a
             href="https://github.com/"
             target="_blank"
             rel="noreferrer"
@@ -46,6 +38,28 @@ export function Footer() {
           >
             GitHub
           </a>
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
+          >
+            LinkedIn
+          </a>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noreferrer"
+            className="text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
+          >
+            Instagram
+          </a>
+          <Link
+            to="/about#resume"
+            className="text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
+          >
+            Resume (PDF)
+          </Link>
           <Link
             to="/legal"
             className="text-[#E9E7E2] hover:text-[#6B7CFF] transition-colors"
