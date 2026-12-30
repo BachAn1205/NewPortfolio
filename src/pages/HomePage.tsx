@@ -8,7 +8,7 @@ import LiveClock from "../components/vf/LiveClock";
 import Availability from "../components/vf/Availability";
 import { VfButton } from "../components/ui/VfButton";
 import { ProjectRow } from "../components/ui/ProjectRow";
-import { projects, experiments, recognition, academicSnapshot } from "../data/cms";
+import { projects, experiments, academicSnapshot } from "../data/cms";
 
 const VOID_SLIDES = [
   {
@@ -44,7 +44,7 @@ export function HomePage() {
   return (
     <div className="w-full bg-[#050506] text-[#E9E7E2]">
       {/* 01 HERO */}
-      <section className="w-full h-screen min-h-[680px] flex flex-col gap-[24px] md:gap-[30px] px-[28px] pt-[78px] pb-[18px] bg-[#050506]">
+      <section id="hero" className="w-full h-screen min-h-[680px] flex flex-col gap-[24px] md:gap-[30px] px-[28px] pt-[78px] pb-[18px] bg-[#050506]">
         {/* VoidExposure canvas */}
         <div className="w-full flex-1 min-h-0 relative overflow-hidden">
           <VoidExposure
@@ -75,12 +75,9 @@ export function HomePage() {
 
         {/* Intro */}
         <div className="w-full flex flex-col lg:flex-row lg:items-center justify-between gap-[20px] md:gap-[32px]">
-          <div className="flex flex-col gap-[6px]">
-            <p className="font-mono-vf text-[12px] text-[#6B7CFF]">
+          <div className="flex flex-col">
+            <p className="font-mono-vf text-[14px] sm:text-[16px] leading-[1.4] text-[#6B7CFF]">
               First-Year Computer Science Applicant · Web Development · Film &amp; Social Analysis
-            </p>
-            <p className="max-w-[440px] text-[15px] leading-[1.45] text-[#E9E7E2]">
-              I build quiet interfaces that move like light.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-[12px]">
@@ -102,7 +99,7 @@ export function HomePage() {
       </section>
 
       {/* 02 INDEX SHEET */}
-      <section className="w-full px-[28px] pt-[140px] pb-[110px] bg-[#050506]">
+      <section id="index" className="w-full px-[28px] pt-[140px] pb-[110px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[56px]">
           <span className="font-mono-vf text-[12px] text-[#7C7C84]">(02) Index</span>
 
@@ -201,7 +198,7 @@ export function HomePage() {
       </section>
 
       {/* 03 STATEMENT */}
-      <section className="w-full px-[28px] py-[150px] bg-[#050506]">
+      <section id="statement" className="w-full px-[28px] py-[150px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[28px]">
           <span className="font-mono-vf text-[12px] text-[#7C7C84]">(03) Practice</span>
           <h2 className="vf-develop font-wide-vf text-[36px] sm:text-[56px] lg:text-[76px] font-medium leading-[1.02] tracking-[-0.03em] text-[#E9E7E2] max-w-[1600px]">
@@ -224,7 +221,7 @@ export function HomePage() {
           </div>
 
           <div className="flex flex-col w-full border-t border-[#1D1D22]">
-            {projects.map((p) => (
+            {projects.slice(0, 2).map((p) => (
               <ProjectRow key={p.id} project={p} />
             ))}
           </div>
@@ -232,7 +229,7 @@ export function HomePage() {
       </section>
 
       {/* 05 CONTACT SHEET (FILM STRIP) */}
-      <section className="w-full pt-[120px] pb-[130px] flex flex-col gap-[48px] bg-[#050506]">
+      <section id="contact-sheet" className="w-full pt-[120px] pb-[130px] flex flex-col gap-[48px] bg-[#050506]">
         <div className="px-[28px] w-full">
           <div className="max-w-[1600px] mx-auto flex items-end justify-between">
             <div className="flex flex-col gap-[14px]">
@@ -278,7 +275,7 @@ export function HomePage() {
       </section>
 
       {/* 06 PRACTICE (GRID FLOOR) */}
-      <section className="w-full pt-[130px] flex flex-col gap-[8px] bg-[#050506]">
+      <section id="practice" className="w-full pt-[130px] flex flex-col gap-[8px] bg-[#050506]">
         <div className="px-[28px] w-full">
           <div className="max-w-[1600px] mx-auto flex flex-col gap-[14px]">
             <span className="font-mono-vf text-[12px] text-[#7C7C84]">(06)</span>
@@ -310,7 +307,7 @@ export function HomePage() {
       </section>
 
       {/* 07 SINCE (YEAR ODOMETER) */}
-      <section className="w-full px-[28px] py-[130px] bg-[#050506]">
+      <section id="since" className="w-full px-[28px] py-[130px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[28px]">
           <span className="font-mono-vf text-[12px] text-[#7C7C84]">(07) Since</span>
           <YearOdometer
@@ -339,7 +336,7 @@ export function HomePage() {
       </section>
 
       {/* 08 LAB */}
-      <section className="w-full px-[28px] py-[130px] bg-[#050506]">
+      <section id="lab" className="w-full px-[28px] py-[130px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[56px]">
           <div className="flex items-end justify-between w-full">
             <div className="flex flex-col gap-[14px]">
@@ -388,7 +385,7 @@ export function HomePage() {
       </section>
 
       {/* 09 RECORD */}
-      <section className="w-full px-[28px] py-[130px] bg-[#050506]">
+      <section id="record" className="w-full px-[28px] py-[130px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[56px]">
           <div className="flex items-end justify-between w-full">
             <div className="flex flex-col gap-[14px]">
@@ -405,33 +402,11 @@ export function HomePage() {
               All honors →
             </Link>
           </div>
-
-          <div className="vf-log flex flex-col w-full border-t border-[#1D1D22]">
-            {recognition.map((rec) => (
-              <div
-                key={rec.id}
-                className="vf-decode vf-inv flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-[12px] py-[22px] border-b border-[#1D1D22]"
-              >
-                <span className="w-[120px] font-mono-vf text-[12px] text-[#7C7C84]">
-                  {rec.year}
-                </span>
-                <span className="flex-1 font-wide-vf text-[20px] md:text-[24px] font-medium tracking-[-0.02em] text-[#E9E7E2]">
-                  {rec.title}
-                </span>
-                <span className="flex-1 font-mono-vf text-[12px] text-[#7C7C84]">
-                  {rec.label}
-                </span>
-                <span className="w-[60px] text-right font-mono-vf text-[12px] text-[#7C7C84]">
-                  0{rec.order}
-                </span>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
       {/* 10 NOW · LISBON */}
-      <section className="w-full px-[28px] py-[130px] bg-[#050506]">
+      <section id="now" className="w-full px-[28px] py-[130px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-[56px] items-start">
           {/* Clock side */}
           <div className="flex flex-col gap-[24px]">
@@ -477,7 +452,7 @@ export function HomePage() {
       </section>
 
       {/* 11 CONTACT */}
-      <section className="w-full px-[28px] pt-[130px] pb-[110px] bg-[#050506]">
+      <section id="contact" className="w-full px-[28px] pt-[130px] pb-[110px] bg-[#050506]">
         <div className="max-w-[1600px] mx-auto flex flex-col gap-[32px]">
           <span className="font-mono-vf text-[12px] text-[#7C7C84]">(11) Contact</span>
           <a

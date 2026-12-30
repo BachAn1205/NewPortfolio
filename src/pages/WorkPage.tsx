@@ -11,7 +11,7 @@ export function WorkPage() {
             WORK
           </h1>
           <p className="max-w-[520px] text-[16px] leading-[1.5] text-[#7C7C84]">
-            Six projects, 2022 to 2026. Hover a row to develop it.
+            Two featured projects, 2026. Hover a row to develop it.
           </p>
         </div>
       </section>

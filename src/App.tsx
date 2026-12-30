@@ -3,6 +3,7 @@ import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { startVfMotion } from "./components/vf/VfMotion";
 import { Navigation } from "./components/layout/Navigation";
 import { Footer } from "./components/layout/Footer";
+import { AppReviewWidget } from "./components/review/AppReviewWidget";
 import { HomePage } from "./pages/HomePage";
 import { WorkPage } from "./pages/WorkPage";
 import { LabPage } from "./pages/LabPage";
@@ -49,6 +50,7 @@ export function App() {
           </Routes>
         </main>
         <Footer />
+        <AppReviewWidget />
       </div>
     </BrowserRouter>
   );
